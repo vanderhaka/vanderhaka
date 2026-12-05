@@ -9,6 +9,10 @@ AI-led full-stack engineer based in **Adelaide, Australia** — building product
 
 - **[vanderhaka/skills](https://github.com/vanderhaka/skills)** — Public Codex skills and skill-authoring utilities.
 
+## Open-Source Contributions
+
+- **[modelcontextprotocol/typescript-sdk#3278](https://github.com/modelcontextprotocol/typescript-sdk/pull/3278)** — Fixed `createMcpHandler` `close()` race condition for in-flight modern requests (`#3276`).
+
 ## Engineering Notes
 
 - **Formal verification in production CI:** TLA+ model checking (TLC across 4.6M+ distinct states) for distributed browser + API + WebRTC + PostgreSQL state machines, paired with negative bug-replay suites.
