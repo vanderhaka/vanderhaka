@@ -7,6 +7,7 @@ AI-led full-stack engineer based in **Adelaide, Australia** — building product
 
 ## Selected Repositories
 
+- **[vanderhaka/live-race-timing](https://github.com/vanderhaka/live-race-timing)** — 3D Mount Panorama (Bathurst 1000) live race timing dashboard, WebSocket ingester, and CDN snapshot fan-out architecture with zero-credential local NDJSON replay (`npm run dev:replay`).
 - **[vanderhaka/skills](https://github.com/vanderhaka/skills)** — Public Codex skills and skill-authoring utilities.
 
 ## Open-Source Contributions
