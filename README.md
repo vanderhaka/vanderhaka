@@ -12,6 +12,7 @@ AI-led full-stack engineer based in **Adelaide, Australia** — building product
 ## Open-Source Contributions
 
 - **[modelcontextprotocol/typescript-sdk#3278](https://github.com/modelcontextprotocol/typescript-sdk/pull/3278)** — Fixed `createMcpHandler` `close()` race condition for in-flight modern requests (`#3276`).
+- **[better-auth/better-auth#13106](https://github.com/better-auth/better-auth/pull/13106)** — Added configurable `skipStateCookieCheck` to `oAuthProxy` so same-origin hand-backs preserve signed OAuth state cookie verification (`#13063`).
 
 ## Engineering Notes
 
